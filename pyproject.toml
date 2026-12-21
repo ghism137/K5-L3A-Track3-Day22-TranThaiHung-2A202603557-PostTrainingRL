@@ -2,7 +2,7 @@
 name = "t3d22"
 version = "1.0.0"
 requires-python = ">=3.11,<3.14"
-dependencies = ["pytest==8.4.2", "PyYAML==6.0.3"]
+dependencies = ["pytest==9.0.3", "PyYAML==6.0.3"]
 
 [project.optional-dependencies]
 smoke = [
